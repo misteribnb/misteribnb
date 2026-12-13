@@ -4,7 +4,7 @@
 
 ### GenLayer Builder · AI Agents · EVM Testnets
 
-Building from Cianjur, Indonesia. I turn everyday local problems into Intelligent Contracts, deploy them on testnets, and keep the proof public.
+I turn everyday local problems into Intelligent Contracts, deploy them on testnets, and keep the proof public.
 
 [![X](https://img.shields.io/badge/X-@Go099x-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Go099x)
 [![GenLayer](https://img.shields.io/badge/GenLayer-MisteriBNB-059669?style=for-the-badge)](https://portal.genlayer.foundation/?ref=VFEB0Y7O)
