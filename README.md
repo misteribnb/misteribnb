@@ -20,7 +20,7 @@ I turn everyday local problems into Intelligent Contracts, deploy them on testne
 
 A fixed price feed cannot read local context. FairPriceJudge takes the item, quoted price, and market reference in plain language, lets GenLayer validators reach consensus on the judgment, and stores the verdict on-chain.
 
-First Bradbury verdict: **FAIR** for 1 kg of medium rice in Cianjur quoted at Rp15000 against a Rp13000 to Rp16000 market reference.
+First Bradbury verdict: **FAIR** for 1 kg of medium rice quoted at Rp15000 against a Rp13000 to Rp16000 market reference.
 
 ## Proof of work
 
